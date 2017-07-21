@@ -4,6 +4,6 @@ Welcome to the osse wiki!
 - [Deep Learning Training Tips](Deep-Learning-Training-Tips)
 - **Literature Reviews**
   - [Fast Weights, Hypernetworks, Temporal Convolutions](Fast-Weights)
-- ** Brilliant Thoughts **
-- ** Experiments **
-- ** Status Reports **
+- **Brilliant Thoughts**
+- **Experiments**
+- **Status Reports**
