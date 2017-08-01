@@ -8,4 +8,5 @@ Welcome to the osse wiki!
 - **About**
   - [About the Physics Enc Net](About-the-physics-enc-net)
 - **Experiments**
+  - [Pred Net](pred-net)
 - **Status Reports**
